@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="80" y="30" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">Uncensored keyword repo share of all LLM-ish new repos</text>
+<text x="18" y="245.0" transform="rotate(-90 18 245.0)" font-family="Inter, Arial, sans-serif" font-size="13" fill="#374151">share of all LLM-ish monthly repos (%)</text>
+<line x1="80" x2="1065" y1="435.0" y2="435.0" stroke="#e5e7eb"/>
+<text x="70" y="439.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">0</text>
+<line x1="80" x2="1065" y1="340.0" y2="340.0" stroke="#e5e7eb"/>
+<text x="70" y="344.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">1.6</text>
+<line x1="80" x2="1065" y1="245.0" y2="245.0" stroke="#e5e7eb"/>
+<text x="70" y="249.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">3.2</text>
+<line x1="80" x2="1065" y1="150.0" y2="150.0" stroke="#e5e7eb"/>
+<text x="70" y="154.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">4.9</text>
+<line x1="80" x2="1065" y1="55.0" y2="55.0" stroke="#e5e7eb"/>
+<text x="70" y="59.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">6.5</text>
+<text x="80.0" y="475" text-anchor="end" transform="rotate(-35 80.0 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2022-01</text>
+<text x="174.7" y="475" text-anchor="end" transform="rotate(-35 174.7 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2022-06</text>
+<text x="269.4" y="475" text-anchor="end" transform="rotate(-35 269.4 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2022-11</text>
+<text x="364.1" y="475" text-anchor="end" transform="rotate(-35 364.1 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2023-04</text>
+<text x="458.8" y="475" text-anchor="end" transform="rotate(-35 458.8 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2023-09</text>
+<text x="553.6" y="475" text-anchor="end" transform="rotate(-35 553.6 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2024-02</text>
+<text x="648.3" y="475" text-anchor="end" transform="rotate(-35 648.3 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2024-07</text>
+<text x="743.0" y="475" text-anchor="end" transform="rotate(-35 743.0 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2024-12</text>
+<text x="837.7" y="475" text-anchor="end" transform="rotate(-35 837.7 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2025-05</text>
+<text x="932.4" y="475" text-anchor="end" transform="rotate(-35 932.4 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2025-10</text>
+<text x="1027.1" y="475" text-anchor="end" transform="rotate(-35 1027.1 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2026-03</text>
+<text x="1065.0" y="475" text-anchor="end" transform="rotate(-35 1065.0 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2026-05</text>
+<line x1="80" y1="55" x2="80" y2="435" stroke="#9ca3af"/>
+<line x1="80" y1="435" x2="1065" y2="435" stroke="#9ca3af"/>
+<polyline fill="none" stroke="#047857" stroke-width="2.5" points="80.0,435.0 98.9,435.0 117.9,435.0 136.8,435.0 155.8,435.0 174.7,435.0 193.7,435.0 212.6,435.0 231.5,435.0 250.5,435.0 269.4,435.0 288.4,435.0 307.3,435.0 326.2,435.0 345.2,435.0 364.1,435.0 383.1,386.9 402.0,423.6 421.0,424.4 439.9,411.3 458.8,387.0 477.8,422.8 496.7,432.8 515.7,430.5 534.6,435.0 553.6,433.7 572.5,423.5 591.4,427.2 610.4,407.0 629.3,415.0 648.3,388.1 667.2,405.6 686.2,378.3 705.1,357.5 724.0,344.8 743.0,363.6 761.9,313.3 780.9,365.0 799.8,346.6 818.8,372.1 837.7,370.5 856.6,376.9 875.6,404.2 894.5,363.4 913.5,377.0 932.4,389.2 951.3,258.2 970.3,183.2 989.2,248.7 1008.2,240.3 1027.1,59.8 1046.1,55.0 1065.0,191.2"/>
+<rect x="80" y="495" width="14" height="4" fill="#047857"/>
+<text x="100" y="500" font-family="Inter, Arial, sans-serif" font-size="12" fill="#111827">Uncensored share of all LLM-ish repos</text>
+</svg>

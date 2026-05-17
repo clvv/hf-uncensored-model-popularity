@@ -1,0 +1,3 @@
+output/models_snapshot.csv
+__pycache__/
+*.pyc

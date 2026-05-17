@@ -1,0 +1,33 @@
+{
+  "collected_at_utc": "2026-05-17T17:11:51+00:00",
+  "uncensored_terms": [
+    "uncensored",
+    "heretic",
+    "abliterated",
+    "abliteration",
+    "censorless",
+    "no-censor",
+    "nocensor",
+    "jailbreak",
+    "liberated"
+  ],
+  "all_model_filters": [
+    "text-generation",
+    "text2text-generation",
+    "conversational",
+    "image-text-to-text",
+    "gguf",
+    "llama.cpp"
+  ],
+  "llm_pipelines": [
+    "conversational",
+    "image-text-to-text",
+    "text-generation",
+    "text2text-generation"
+  ],
+  "models_total": 546244,
+  "uncensored_models": 9511,
+  "all_llmish_models": 536733,
+  "start_month": "2022-01",
+  "end_month": "2026-05"
+}
