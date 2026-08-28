@@ -441,6 +441,7 @@ def write_report(path: Path, rows: list[dict[str, str]], months: list[str], snap
   <img src=\"rolling_downloads_by_creation_month.svg\" alt=\"Rolling downloads by creation month\">
   <img src=\"all_time_downloads_by_creation_month.svg\" alt=\"All-time downloads by creation month\">
   <img src=\"uncensored_share_of_all_llmish.svg\" alt=\"Uncensored keyword repo share of all LLM-ish new repos\">
+  <img src=\"uncensored_rolling_download_share_2025_2026.svg\" alt=\"Uncensored share of rolling downloads for 2025 and 2026 creation cohorts\">
   <img src=\"uncensored_rolling_download_share.svg\" alt=\"Uncensored share of rolling downloads by creation month\">
   <img src=\"uncensored_all_time_download_share.svg\" alt=\"Uncensored share of all-time downloads by creation month\">
 
@@ -589,6 +590,22 @@ def main() -> None:
         "share of all LLM-ish rolling downloads (%)",
         log_y=False,
     )
+    focused_indices = [
+        i for i, month in enumerate(months) if "2025-01" <= month <= "2026-12"
+    ]
+    if focused_indices:
+        svg_line_chart(
+            out_dir / "uncensored_rolling_download_share_2025_2026.svg",
+            "Uncensored share of rolling downloads: 2025-2026 creation cohorts",
+            [months[i] for i in focused_indices],
+            {
+                "uncensored_rolling_download_share": [
+                    rolling_download_share[i] for i in focused_indices
+                ]
+            },
+            "share of all LLM-ish rolling downloads (%)",
+            log_y=False,
+        )
     svg_line_chart(
         out_dir / "uncensored_all_time_download_share.svg",
         "Uncensored share of all-time downloads by creation month",

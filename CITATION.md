@@ -48,11 +48,12 @@ Because Hugging Face counters and repo lists are live, a future rerun may differ
 ## SHA-256 hashes
 
 ```
-e6905cbc4ff9a20843e535cd80771d6abdef4b7c1454cfdf3e67bb5ea701721c  collect_hf_popularity.py
+b6fb4bcc42e1a0bdde6e0faccc55ce0bd4221fafa40566565c891d21169ac0f7  collect_hf_popularity.py
 c094cd8fcd932e2bf86c4c87d980d94fd770debe6817f9ddb9b7cd1f7afd4bec  output/models_snapshot.csv
 b762251f2815942fd3a58cce6cbb5858233cb8a377a50ce760a605d57e26c6bf  output/models_snapshot.csv.gz
 2c086f5ec410f83a8aa168a6937a881b0199f63e6c774b45c8043ef30daaf2a2  output/monthly_aggregates.csv
-74aef63d6bc661179e02cc421a66f1c4b316c3dc6858a7979e85a2b803b4c90b  output/report_inline.html
+37b9ec322b35c1fdb4b2c87e8fbe22b3ac9d636f24873e989029a9aea00ca484  output/uncensored_rolling_download_share_2025_2026.svg
+c7ab2aedeffa7d8d186712e253143d672fa907adb1334014d2be7669e546e859  output/report_inline.html
 ```
 
 ## Recommended public hosting
