@@ -2,16 +2,17 @@
 
 > Fully AI-generated analysis and repository. Treat this as a reproducible public snapshot, not as an official Hugging Face dataset or audited academic study.
 
-This repo supports a chart used in a tweet about permissionless AI: uncensored/heretic keyword-matched Hugging Face model repos reached about `15.24%` of current rolling downloads among LLM-ish repos created in May 2026 so far.
+This repo tracks a reproducible snapshot of uncensored/heretic keyword-matched Hugging Face model popularity. In the latest snapshot, these repos account for `13.85%` of current rolling downloads among LLM-ish repos created in August 2026 through the snapshot time.
 
 ## Headline
 
-- Snapshot time: `2026-05-17T17:11:51+00:00`
-- All LLM-ish model repos in snapshot: `536,733`
-- Uncensored/heretic keyword repos: `9,511`
-- Uncensored share of model repos: `1.8%`
-- Uncensored share of all-time downloads: `0.9%`
-- 2026-05 so far: `4.16%` of new repos, `15.24%` of rolling downloads, `15.22%` of all-time downloads
+- Snapshot time: `2026-08-28T15:30:11+00:00`
+- All LLM-ish model repos in snapshot: `600,527`
+- Uncensored/heretic keyword repos: `12,951`
+- Uncensored share of model repos: `2.2%`
+- Uncensored share of rolling downloads: `4.0%`
+- Uncensored share of all-time downloads: `1.4%`
+- 2026-08 through the snapshot time: `6.61%` of new repos, `13.85%` of rolling downloads, `13.85%` of all-time downloads
 
 ![Uncensored share of rolling downloads by creation month](output/uncensored_rolling_download_share.svg)
 
@@ -56,8 +57,8 @@ Fresh runs will differ because Hugging Face repos and counters are live. To veri
 ## Hashes
 
 ```text
-3a3fdf0116fd769e8eddea6612cde53d026d75a150634af0a1f5a67eff051fcd  collect_hf_popularity.py
-44bc483c5f2cb446a9cf5185a484491f83e049ac53aa7d0c378a2e08c5f253c8  output/models_snapshot.csv.gz
-662ea2382f6e876906640568e9e98a23d70693214b888321a2fa2382a7ede91e  output/monthly_aggregates.csv
-5dfef40141d02cf39cb31e076988a83796fde0070cdd2968a5cf572a01f8b2e5  output/report_inline.html
+e6905cbc4ff9a20843e535cd80771d6abdef4b7c1454cfdf3e67bb5ea701721c  collect_hf_popularity.py
+b762251f2815942fd3a58cce6cbb5858233cb8a377a50ce760a605d57e26c6bf  output/models_snapshot.csv.gz
+2c086f5ec410f83a8aa168a6937a881b0199f63e6c774b45c8043ef30daaf2a2  output/monthly_aggregates.csv
+74aef63d6bc661179e02cc421a66f1c4b316c3dc6858a7979e85a2b803b4c90b  output/report_inline.html
 ```

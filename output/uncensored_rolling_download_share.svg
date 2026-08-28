@@ -5,28 +5,28 @@
 <line x1="80" x2="1065" y1="435.0" y2="435.0" stroke="#e5e7eb"/>
 <text x="70" y="439.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">0</text>
 <line x1="80" x2="1065" y1="340.0" y2="340.0" stroke="#e5e7eb"/>
-<text x="70" y="344.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">3.8</text>
+<text x="70" y="344.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">3.5</text>
 <line x1="80" x2="1065" y1="245.0" y2="245.0" stroke="#e5e7eb"/>
-<text x="70" y="249.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">7.6</text>
+<text x="70" y="249.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">6.9</text>
 <line x1="80" x2="1065" y1="150.0" y2="150.0" stroke="#e5e7eb"/>
-<text x="70" y="154.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">11</text>
+<text x="70" y="154.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">10</text>
 <line x1="80" x2="1065" y1="55.0" y2="55.0" stroke="#e5e7eb"/>
-<text x="70" y="59.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">15</text>
+<text x="70" y="59.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">14</text>
 <text x="80.0" y="475" text-anchor="end" transform="rotate(-35 80.0 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2022-01</text>
-<text x="174.7" y="475" text-anchor="end" transform="rotate(-35 174.7 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2022-06</text>
-<text x="269.4" y="475" text-anchor="end" transform="rotate(-35 269.4 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2022-11</text>
-<text x="364.1" y="475" text-anchor="end" transform="rotate(-35 364.1 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2023-04</text>
-<text x="458.8" y="475" text-anchor="end" transform="rotate(-35 458.8 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2023-09</text>
-<text x="553.6" y="475" text-anchor="end" transform="rotate(-35 553.6 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2024-02</text>
-<text x="648.3" y="475" text-anchor="end" transform="rotate(-35 648.3 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2024-07</text>
-<text x="743.0" y="475" text-anchor="end" transform="rotate(-35 743.0 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2024-12</text>
-<text x="837.7" y="475" text-anchor="end" transform="rotate(-35 837.7 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2025-05</text>
-<text x="932.4" y="475" text-anchor="end" transform="rotate(-35 932.4 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2025-10</text>
-<text x="1027.1" y="475" text-anchor="end" transform="rotate(-35 1027.1 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2026-03</text>
-<text x="1065.0" y="475" text-anchor="end" transform="rotate(-35 1065.0 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2026-05</text>
+<text x="169.5" y="475" text-anchor="end" transform="rotate(-35 169.5 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2022-06</text>
+<text x="259.1" y="475" text-anchor="end" transform="rotate(-35 259.1 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2022-11</text>
+<text x="348.6" y="475" text-anchor="end" transform="rotate(-35 348.6 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2023-04</text>
+<text x="438.2" y="475" text-anchor="end" transform="rotate(-35 438.2 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2023-09</text>
+<text x="527.7" y="475" text-anchor="end" transform="rotate(-35 527.7 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2024-02</text>
+<text x="617.3" y="475" text-anchor="end" transform="rotate(-35 617.3 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2024-07</text>
+<text x="706.8" y="475" text-anchor="end" transform="rotate(-35 706.8 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2024-12</text>
+<text x="796.4" y="475" text-anchor="end" transform="rotate(-35 796.4 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2025-05</text>
+<text x="885.9" y="475" text-anchor="end" transform="rotate(-35 885.9 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2025-10</text>
+<text x="975.5" y="475" text-anchor="end" transform="rotate(-35 975.5 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2026-03</text>
+<text x="1065.0" y="475" text-anchor="end" transform="rotate(-35 1065.0 475)" font-family="Inter, Arial, sans-serif" font-size="11" fill="#4b5563">2026-08</text>
 <line x1="80" y1="55" x2="80" y2="435" stroke="#9ca3af"/>
 <line x1="80" y1="435" x2="1065" y2="435" stroke="#9ca3af"/>
-<polyline fill="none" stroke="#7c3aed" stroke-width="2.5" points="80.0,435.0 98.9,435.0 117.9,435.0 136.8,435.0 155.8,435.0 174.7,435.0 193.7,435.0 212.6,435.0 231.5,435.0 250.5,435.0 269.4,435.0 288.4,435.0 307.3,435.0 326.2,435.0 345.2,435.0 364.1,435.0 383.1,404.4 402.0,434.6 421.0,434.9 439.9,432.1 458.8,355.3 477.8,432.0 496.7,434.6 515.7,433.6 534.6,435.0 553.6,434.9 572.5,434.7 591.4,432.3 610.4,426.0 629.3,432.8 648.3,414.3 667.2,422.4 686.2,431.6 705.1,278.1 724.0,422.1 743.0,385.4 761.9,407.8 780.9,413.7 799.8,410.4 818.8,428.6 837.7,408.7 856.6,409.6 875.6,428.9 894.5,421.9 913.5,427.8 932.4,430.3 951.3,361.6 970.3,406.3 989.2,365.9 1008.2,290.3 1027.1,216.0 1046.1,181.8 1065.0,55.0"/>
+<polyline fill="none" stroke="#7c3aed" stroke-width="2.5" points="80.0,435.0 97.9,435.0 115.8,435.0 133.7,435.0 151.6,435.0 169.5,435.0 187.5,435.0 205.4,435.0 223.3,435.0 241.2,435.0 259.1,435.0 277.0,435.0 294.9,435.0 312.8,435.0 330.7,435.0 348.6,435.0 366.5,420.5 384.5,432.4 402.4,434.8 420.3,434.0 438.2,257.2 456.1,417.3 474.0,434.9 491.9,433.5 509.8,435.0 527.7,435.0 545.6,433.8 563.5,431.0 581.5,424.4 599.4,430.2 617.3,419.7 635.2,413.1 653.1,430.2 671.0,392.3 688.9,423.0 706.8,325.4 724.7,418.3 742.6,395.2 760.5,412.1 778.5,413.1 796.4,406.8 814.3,380.0 832.2,432.1 850.1,418.2 868.0,421.6 885.9,422.5 903.8,99.9 921.7,375.1 939.6,346.0 957.5,407.4 975.5,223.7 993.4,162.4 1011.3,298.7 1029.2,278.1 1047.1,146.2 1065.0,55.0"/>
 <rect x="80" y="495" width="14" height="4" fill="#7c3aed"/>
 <text x="100" y="500" font-family="Inter, Arial, sans-serif" font-size="12" fill="#111827">Rolling download share</text>
 </svg>

@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-05-17T17:11:51+00:00",
+  "collected_at_utc": "2026-08-28T15:30:11+00:00",
   "uncensored_terms": [
     "uncensored",
     "heretic",
@@ -25,9 +25,9 @@
     "text-generation",
     "text2text-generation"
   ],
-  "models_total": 546244,
-  "uncensored_models": 9511,
-  "all_llmish_models": 536733,
+  "models_total": 613478,
+  "uncensored_models": 12951,
+  "all_llmish_models": 600527,
   "start_month": "2022-01",
-  "end_month": "2026-05"
+  "end_month": "2026-08"
 }

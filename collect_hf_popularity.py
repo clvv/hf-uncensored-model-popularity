@@ -484,7 +484,7 @@ def percent_share(numerator: list[float], denominator: list[float]) -> list[floa
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--out", default="research/hf-censorship-popularity/output")
+    parser.add_argument("--out", default="output")
     parser.add_argument("--start-month", default="2022-01")
     parser.add_argument("--keyword-limit", type=int, default=None)
     parser.add_argument("--all-limit", type=int, default=None)
@@ -534,6 +534,7 @@ def main() -> None:
     with (out_dir / "monthly_aggregates.csv").open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(
             f,
+            lineterminator="\n",
             fieldnames=[
                 "month",
                 "uncensored_models",

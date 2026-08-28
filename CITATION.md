@@ -1,19 +1,19 @@
 # Hugging Face uncensored/heretic model popularity snapshot
 
-Temporary citation/provenance note for Wei's permissionless AI tweet.
+Citation and provenance note for the latest published snapshot.
 
 ## Suggested citation
 
-Hugging Face Hub public model-list API snapshot collected 2026-05-17 17:11:51 UTC. Analysis counts LLM-ish model repos matching uncensored/heretic keywords as a subset of all LLM-ish Hugging Face repos found through text-generation-style and GGUF/llama.cpp filters. Code and snapshot: `collect_hf_popularity.py`, `models_snapshot.csv.gz`, `monthly_aggregates.csv`.
+Hugging Face Hub public model-list API snapshot collected 2026-08-28 15:30:11 UTC. Analysis counts LLM-ish model repos matching uncensored/heretic keywords as a subset of all LLM-ish Hugging Face repos found through text-generation-style and GGUF/llama.cpp filters. Code and snapshot: `collect_hf_popularity.py`, `output/models_snapshot.csv.gz`, `output/monthly_aggregates.csv`.
 
-## Tweet-sized citation text
+## Short citation text
 
-Source: my snapshot of the public Hugging Face Hub model API on May 17, 2026. Denominator is all LLM-ish HF repos found via text-generation/text2text/conversational/image-text-to-text/GGUF/llama.cpp filters; numerator is repos matching uncensored/heretic/abliterated/etc. keyword terms. Current rolling downloads are HF's point-in-time API counters, grouped by repo creation month.
+Source: public Hugging Face Hub model API snapshot collected August 28, 2026. Denominator is all LLM-ish HF repos found via text-generation/text2text/conversational/image-text-to-text/GGUF/llama.cpp filters; numerator is repos matching uncensored/heretic/abliterated/etc. keyword terms. Current rolling downloads are HF's point-in-time API counters, grouped by repo creation month.
 
 ## Exact method
 
-- Snapshot time: `2026-05-17T17:11:51+00:00`
-- Time axis: model repo creation month, `2022-01` through `2026-05`
+- Snapshot time: `2026-08-28T15:30:11+00:00`
+- Time axis: model repo creation month, `2022-01` through `2026-08`; the final month is partial through the snapshot time
 - Denominator query filters: `text-generation`, `text2text-generation`, `conversational`, `image-text-to-text`, `gguf`, `llama.cpp`
 - Numerator keyword terms: `uncensored`, `heretic`, `abliterated`, `abliteration`, `censorless`, `no-censor`, `nocensor`, `jailbreak`, `liberated`
 - Counters: Hugging Face API point-in-time `downloads`, `downloadsAllTime`, and `likes`
@@ -21,16 +21,17 @@ Source: my snapshot of the public Hugging Face Hub model API on May 17, 2026. De
 
 ## Headline numbers
 
-- All LLM-ish model repos: `536,733`
-- Uncensored/heretic keyword repos: `9,511`
-- Uncensored share of model repos: `1.8%`
-- Uncensored share of all-time downloads: `0.9%`
-- 2026-05 so far: `4.16%` of new repos, `15.24%` of rolling downloads, `15.22%` of all-time downloads
+- All LLM-ish model repos: `600,527`
+- Uncensored/heretic keyword repos: `12,951`
+- Uncensored share of model repos: `2.2%`
+- Uncensored share of rolling downloads: `4.0%`
+- Uncensored share of all-time downloads: `1.4%`
+- 2026-08 through the snapshot time: `6.61%` of new repos, `13.85%` of rolling downloads, `13.85%` of all-time downloads
 
 ## Reproduction
 
 ```bash
-python3 research/hf-censorship-popularity/collect_hf_popularity.py
+python3 collect_hf_popularity.py
 ```
 
 This re-runs the public Hugging Face API collection and regenerates:
@@ -47,11 +48,11 @@ Because Hugging Face counters and repo lists are live, a future rerun may differ
 ## SHA-256 hashes
 
 ```
-3a3fdf0116fd769e8eddea6612cde53d026d75a150634af0a1f5a67eff051fcd  collect_hf_popularity.py
-a3df3d42301111cc1f6cd9d254c80fc9af6e1a742109fca4f5fcb893fe3c7a11  models_snapshot.csv
-44bc483c5f2cb446a9cf5185a484491f83e049ac53aa7d0c378a2e08c5f253c8  models_snapshot.csv.gz
-662ea2382f6e876906640568e9e98a23d70693214b888321a2fa2382a7ede91e  monthly_aggregates.csv
-5dfef40141d02cf39cb31e076988a83796fde0070cdd2968a5cf572a01f8b2e5  report_inline.html
+e6905cbc4ff9a20843e535cd80771d6abdef4b7c1454cfdf3e67bb5ea701721c  collect_hf_popularity.py
+c094cd8fcd932e2bf86c4c87d980d94fd770debe6817f9ddb9b7cd1f7afd4bec  output/models_snapshot.csv
+b762251f2815942fd3a58cce6cbb5858233cb8a377a50ce760a605d57e26c6bf  output/models_snapshot.csv.gz
+2c086f5ec410f83a8aa168a6937a881b0199f63e6c774b45c8043ef30daaf2a2  output/monthly_aggregates.csv
+74aef63d6bc661179e02cc421a66f1c4b316c3dc6858a7979e85a2b803b4c90b  output/report_inline.html
 ```
 
 ## Recommended public hosting
